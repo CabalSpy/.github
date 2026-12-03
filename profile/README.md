@@ -1,8 +1,18 @@
-# CabalSpy — KOL Wallet Tracker, Smart Money API & Whale Tracking
+# CabalSpy — Solana KOL API, KOL Wallet Tracker & Smart Money API
 
 **The real-time multi-chain data layer for labeled wallets: KOLs, Smart Money and Whales on Solana, BNB Chain, Base, Ethereum and Robinhood Chain.**
 
-CabalSpy is a **KOL API** and **Smart Money API** for trading terminals, copy-trading apps, analysts and AI agents. We track **6,000+ labeled wallets** — **2,900+ KOL wallets** linked to their X (Twitter) profiles, **3,000+ Smart Money wallets** picked by on-chain track record, and Solana Whales. 30+ REST endpoints and 6 WebSocket streams deliver every trade, holding and PnL change the moment a tracked wallet moves — no polling.
+CabalSpy is a **Solana KOL API** and **Smart Money API** for trading terminals, copy-trading apps, analysts and AI agents. We track **6,000+ labeled wallets** — **2,900+ KOL wallets** linked to their X (Twitter) profiles, **3,000+ Smart Money wallets** picked by on-chain track record, and Solana Whales. 30+ REST endpoints and 6 WebSocket streams deliver every trade, holding and PnL change the moment a tracked wallet moves — no polling.
+
+## Solana KOL API in one request
+
+Every KOL wallet on Solana with name, X profile and picture, plus live trades, PnL and holdings — one REST call or one WebSocket stream:
+
+```bash
+curl "https://api.cabalspy.xyz/v1/wallets?blockchain=solana&type=kol&api_key=YOUR_KEY"
+```
+
+Free API key: [apidashboard.cabalspy.xyz](https://apidashboard.cabalspy.xyz/register) · Guide: [Solana KOL API](https://www.cabalspy.xyz/solana-kol-api/) · SDKs for [TypeScript](https://github.com/CabalSpy/cabalspy-js), [Python](https://github.com/CabalSpy/cabalspy-python) and [Rust](https://github.com/CabalSpy/cabalspy-rust).
 
 ## Coverage
 
