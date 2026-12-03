@@ -12,7 +12,7 @@ Every KOL wallet on Solana with name, X profile and picture, plus live trades, P
 curl "https://api.cabalspy.xyz/v1/wallets?blockchain=solana&type=kol&api_key=YOUR_KEY"
 ```
 
-Free API key: [apidashboard.cabalspy.xyz](https://apidashboard.cabalspy.xyz/register) · Guide: [Solana KOL API](https://www.cabalspy.xyz/solana-kol-api/) · SDKs for [TypeScript](https://github.com/CabalSpy/cabalspy-js), [Python](https://github.com/CabalSpy/cabalspy-python) and [Rust](https://github.com/CabalSpy/cabalspy-rust).
+Free API key: [apidashboard.cabalspy.xyz](https://apidashboard.cabalspy.xyz/register) · Overview: [**kol-api**](https://github.com/CabalSpy/kol-api) · Guide: [Solana KOL API](https://www.cabalspy.xyz/solana-kol-api/) · SDKs for [TypeScript](https://github.com/CabalSpy/cabalspy-js), [Python](https://github.com/CabalSpy/cabalspy-python) and [Rust](https://github.com/CabalSpy/cabalspy-rust).
 
 ## Coverage
 
