@@ -1,41 +1,68 @@
-# CabalSpy — KOL Wallet Tracker & Smart Money API
+# CabalSpy — KOL Wallet Tracker, Smart Money API & Whale Tracking
 
-**Real-time multi-chain data layer for labeled KOL, Smart Money and Whale wallets.**
+**The real-time multi-chain data layer for labeled wallets: KOLs, Smart Money and Whales on Solana, BNB Chain, Base, Ethereum and Robinhood Chain.**
 
-CabalSpy is a KOL wallet tracker and Smart Money wallet tracker covering Solana, Ethereum, BNB Chain, Base and Robinhood. 2000+ tracked wallets, 30+ REST endpoints and 6 WebSocket streams deliver real-time KOL data and Smart Money data the moment a tracked wallet trades — no polling required.
+CabalSpy is a **KOL API** and **Smart Money API** for trading terminals, copy-trading apps, analysts and AI agents. We track **6,000+ labeled wallets** — **2,900+ KOL wallets** linked to their X (Twitter) profiles, **3,000+ Smart Money wallets** picked by on-chain track record, and Solana Whales. 30+ REST endpoints and 6 WebSocket streams deliver every trade, holding and PnL change the moment a tracked wallet moves — no polling.
+
+## Coverage
+
+| Chain | KOL wallets | Smart Money wallets | Whales |
+|---|---|---|---|
+| Solana | 1,200+ | 1,000+ | ✓ |
+| BNB Chain | 1,700+ | 600+ | — |
+| Base | 1,700+ | 100+ | — |
+| Ethereum | 1,700+ | 700+ | — |
+| Robinhood Chain | 1,700+ | 650+ | — |
+
+*As of December 2026. Every KOL wallet carries a name, X profile and picture.*
+
+## Integrations
+
+**Official SDKs** — full v1 REST and WebSocket coverage
+- TypeScript / JavaScript — [`cabalspy`](https://www.npmjs.com/package/cabalspy) · [cabalspy-js](https://github.com/CabalSpy/cabalspy-js)
+- Python — [`cabalspy`](https://pypi.org/project/cabalspy/) · [cabalspy-python](https://github.com/CabalSpy/cabalspy-python)
+- Rust — [`cabalspy`](https://crates.io/crates/cabalspy) · [cabalspy-rust](https://github.com/CabalSpy/cabalspy-rust)
+
+**AI agents**
+- [CabalSpy MCP Server](https://github.com/CabalSpy/CabalSpy-MCP-Server) — KOL, Smart Money and Whale data as MCP tools for Claude, Cursor and any MCP client. Listed on Smithery and Glama.
+- x402 pay-per-request — AI agents pay in USDC, no account or API key: [`cabalspy-x402`](https://github.com/CabalSpy/cabalspy-x402) (TypeScript) · [`cabalspy-x402`](https://github.com/CabalSpy/cabalspy-x402-python) (Python)
+
+**CabalSpy ID — SocialFi layer**
+- Login with X plus verified wallets, live trades and PnL of your users, token theses, leaderboards and copy trading.
+- SDKs: [cabalspy-id-js](https://github.com/CabalSpy/cabalspy-id-js) · [cabalspy-id-python](https://github.com/CabalSpy/cabalspy-id-python) · [socialfi-api](https://github.com/CabalSpy/socialfi-api) · [socialfi-thesis](https://github.com/CabalSpy/socialfi-thesis) · [socialfi-widget](https://github.com/CabalSpy/socialfi-widget)
+
+**Products**
+- **Calls** — curated token calls via REST and WebSocket.
+- **Trading Terminal** — [app.cabalspy.xyz](https://app.cabalspy.xyz/)
+- **Leaderboard** — [leaderboard.cabalspy.xyz](https://leaderboard.cabalspy.xyz/) for KOL and Smart Money PnL rankings.
+- **Widget** — embeddable live wallet bubble map, one iframe.
+- **AlphaBot** — AI call bot surfacing high-signal token calls from real-time KOL activity.
+- **Chrome Extension** — see which KOL and Smart Money wallets hold any token, how much, and their win rate.
+
+**Examples**
+- [Leaderboard-Demo](https://github.com/CabalSpy/Leaderboard-Demo) · [Wallet-Tracker-Demo](https://github.com/CabalSpy/Wallet-Tracker-Demo) · [kol-realtime-holder-table](https://github.com/CabalSpy/kol-realtime-holder-table) · [kol-tradingview-integration](https://github.com/CabalSpy/kol-tradingview-integration)
 
 ## Use cases
 
-- **Wallet Tracking** — Full trader profile: stats, realized PnL, live holdings and a PnL calendar for any tracked wallet. *(Solana, ETH, BNB, Base, Robinhood)*
-- **Leaderboard** — Rank KOL, Smart Money and Whale wallets by PnL, win rate, trades or volume. *(Solana, ETH, BNB, Base, Robinhood)*
-- **Wallet Count** — Live badge showing how many tracked KOL wallets are in a token right now. *(Solana, ETH, BNB, Base, Robinhood)*
-- **Chart Events** — Live buy/sell bubbles on a price chart the moment a KOL trades. *(Solana, ETH, BNB, Base, Robinhood)*
-- **Supply Holding** — Real-time % of token supply held by tracked wallets. *(Solana, ETH, BNB, Base, Robinhood)*
-- **Signal Service** — Cluster detection and live entry/exit alerts when multiple KOL or Smart Money wallets buy together. *(Solana, ETH, BNB, Base, Robinhood)*
-- **Real-Time Holding Table** — Live holder table merging position, native balance and bundle flags. *(Solana only)*
-- **Widget** — Embeddable live wallet bubble map, one iframe. *(Solana, BNB, Base, Robinhood)*
-- **KOL Bundle Detection** — Detect coordinated KOL + side-wallet buys with a confidence score. *(Solana only)*
-- **PnL Calendar** — Day-by-day realized PnL calendar, win/loss streaks at a glance. *(Solana, ETH, BNB, Base, Robinhood)*
-
-## What we offer
-
-- **KOL API / Smart Money API** — 30+ REST endpoints for leaderboards, wallet stats, transaction feeds, signals and per-token analytics.
-- **WebSocket (Realtime KOL & Smart Money Data)** — 6 live streams: transactions, holders, balances, bundles, signals and wallet counts.
-- **Widget** — Embeddable KOL wallet tracker widget for any token or wallet address.
-- **Dashboard** — Web-based leaderboard at [cabalspy.xyz](https://cabalspy.xyz/) with PNL rankings, win rates and wallet visualizations.
-- **AlphaBot** — AI call bot with a 72% hit rate, surfacing high-signal token calls from real-time KOL activity.
-- **Chrome Extension** — Scan any token and see which KOLs/Smart Money wallets are in it, how much, and their win rate.
-
-## Supported chains
-Solana · Ethereum · BNB Chain · Base · Robinhood
+- **Wallet Tracking** — full trader profile: stats, realized PnL, live holdings and a PnL calendar for any tracked wallet. *(all chains)*
+- **Leaderboard** — rank KOL, Smart Money and Whale wallets by PnL, win rate, trades or volume. *(all chains)*
+- **Wallet Count** — live badge showing how many KOL and Smart Money wallets are in a token right now. *(all chains)*
+- **Chart Events** — live buy/sell bubbles on a price chart the moment a KOL trades. *(all chains)*
+- **Supply Holding** — real-time share of token supply held by tracked wallets. *(all chains)*
+- **Signal Service** — cluster detection and live entry/exit alerts when several KOL or Smart Money wallets buy together. *(all chains)*
+- **Real-Time Holding Table** — live holder table merging position, native balance and bundle flags. *(Solana)*
+- **KOL Bundle Detection** — coordinated KOL and side-wallet buys with a confidence score. *(Solana)*
+- **PnL Calendar** — day-by-day realized PnL, win and loss streaks at a glance. *(all chains)*
 
 ## Who uses it
+
 CabalSpy's KOL API and Smart Money API power [Axiom Exchange](https://x.com/AxiomExchange), [Trade Genius](https://tradegenius.com/), [o1 Exchange](https://x.com/o1_exchange), [Trojan on Solana](https://x.com/TrojanOnSolana) and [Glyde](https://x.com/GlydeGG), among others.
 
 ## Links
-- 🌐 [cabalspy.xyz](https://cabalspy.xyz/)
-- 📖 [Documentation](https://docs.cabalspy.xyz/)
-- 🔑 [API Dashboard](https://apidashboard.cabalspy.xyz/)
+
+- 🌐 [cabalspy.xyz](https://www.cabalspy.xyz/) — [KOL API](https://www.cabalspy.xyz/kol-api/) · [Smart Money API](https://www.cabalspy.xyz/smart-money-api/) · [Solana KOL API](https://www.cabalspy.xyz/solana-kol-api/) · [SDKs](https://www.cabalspy.xyz/sdks/) · [MCP](https://www.cabalspy.xyz/mcp/) · [Pricing](https://www.cabalspy.xyz/pricing/)
+- 📖 [Documentation](https://docs.cabalspy.xyz/) · [Changelog](https://docs.cabalspy.xyz/changelog)
+- 🔑 [API Dashboard — start for free](https://apidashboard.cabalspy.xyz/register)
 - 🐦 [@CabalSpySol](https://x.com/CabalSpySol)
-- 💬 [Discord](https://discord.gg/9CZTBzdrxU)
-- 📲 [Telegram](https://t.me/+EAr6mh7ar083MmJi)
+- 💬 [Discord](https://discord.gg/YgTPeZ2UYc)
+- 📲 [Telegram](https://t.me/CabalSpyPortal)
