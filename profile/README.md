@@ -2,7 +2,7 @@
 
 **The real-time multi-chain data layer for labeled wallets: KOLs, Smart Money and Whales on Solana, BNB Chain, Base, Ethereum, Robinhood Chain and Elysium.**
 
-CabalSpy is a **Solana KOL API** and **Smart Money API** for trading terminals, copy-trading apps, analysts and AI agents. We track **6,000+ labeled wallets** — **3,000+ KOL wallets** linked to their X (Twitter) profiles, **3,000+ Smart Money wallets** picked by on-chain track record, and Solana Whales. 30+ REST endpoints and 6 WebSocket streams deliver every trade, holding and PnL change the moment a tracked wallet moves — no polling.
+CabalSpy is a **Solana KOL API** and **Smart Money API** for trading terminals, copy-trading apps, analysts and AI agents. We track **6,000+ labeled wallets** — **3,000+ KOL wallets** linked to their X (Twitter) profiles, **3,000+ Smart Money wallets** picked by on-chain track record, and Solana Whales. 30+ REST endpoints and 8 WebSocket streams deliver every trade, holding and PnL change the moment a tracked wallet moves — no polling.
 
 ## Solana KOL API in one request
 
@@ -18,12 +18,12 @@ Free API key: [apidashboard.cabalspy.xyz](https://apidashboard.cabalspy.xyz/regi
 
 | Chain | KOL wallets | Smart Money wallets | Whales |
 |---|---|---|---|
-| Solana | 1,200+ | 1,000+ | ✓ |
-| BNB Chain | 1,700+ | 600+ | — |
-| Base | 1,700+ | 100+ | — |
-| Ethereum | 1,700+ | 700+ | — |
-| Robinhood Chain | 1,700+ | 650+ | — |
-| Elysium | 1,700+ | 50+ | — |
+| Solana | 1,300+ | 1,000+ | ✓ |
+| BNB Chain | 2,100+ | 600+ | — |
+| Base | 2,100+ | 100+ | — |
+| Ethereum | 2,100+ | 700+ | — |
+| Robinhood Chain | 2,100+ | 650+ | — |
+| Elysium | 2,100+ | 50+ | — |
 
 *As of December 2026. Every KOL wallet carries a name, X profile and picture.*
 
@@ -35,7 +35,7 @@ Free API key: [apidashboard.cabalspy.xyz](https://apidashboard.cabalspy.xyz/regi
 - Rust — [`cabalspy`](https://crates.io/crates/cabalspy) · [cabalspy-rust](https://github.com/CabalSpy/cabalspy-rust)
 
 **AI agents**
-- [CabalSpy MCP Server](https://github.com/CabalSpy/CabalSpy-MCP-Server) — KOL, Smart Money and Whale data as MCP tools for Claude, Cursor and any MCP client. Listed on Smithery and Glama.
+- [CabalSpy MCP Server](https://github.com/CabalSpy/CabalSpy-MCP-Server) — KOL, Smart Money and Whale data as MCP tools for Claude, Cursor and any MCP client. Listed on Glama.
 - x402 pay-per-request — AI agents pay in USDC, no account or API key: [`cabalspy-x402`](https://github.com/CabalSpy/cabalspy-x402) (TypeScript) · [`cabalspy-x402`](https://github.com/CabalSpy/cabalspy-x402-python) (Python)
 
 **CabalSpy ID — SocialFi layer**
