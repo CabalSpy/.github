@@ -39,7 +39,7 @@ curl "https://api.cabalspy.xyz/v1/tokens/deployer?blockchain=solana&mint=MINT_AD
 
 ## Integrations
 
-**Official SDKs** — REST in all three, WebSocket streams in TypeScript and Python
+**Official SDKs** — REST in all three (Rust without deployer endpoints for now), WebSocket streams in TypeScript and Python
 - TypeScript / JavaScript — [`cabalspy`](https://www.npmjs.com/package/cabalspy) · [cabalspy-js](https://github.com/CabalSpy/cabalspy-js)
 - Python — [`cabalspy`](https://pypi.org/project/cabalspy/) · [cabalspy-python](https://github.com/CabalSpy/cabalspy-python)
 - Rust — [`cabalspy`](https://crates.io/crates/cabalspy) · [cabalspy-rust](https://github.com/CabalSpy/cabalspy-rust)
