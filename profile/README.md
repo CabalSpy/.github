@@ -1,10 +1,12 @@
-# CabalSpy — KOL, Smart Money & Token Deployer API for Solana and EVM
+# CabalSpy — The Labeled Wallet API: KOLs, Smart Money, Whales, Deployers, Snipers & Insiders
 
 **The real-time multi-chain data layer for labeled wallets and token deployers: KOLs, Smart Money, Whales and the devs behind new tokens on Solana, BNB Chain, Base, Ethereum, Robinhood Chain and Elysium.**
 
 CabalSpy is a **Solana KOL API** and **Smart Money API** for trading terminals, copy-trading apps, analysts and AI agents. We track **6,000+ labeled wallets** — **3,000+ KOL wallets** linked to their X (Twitter) profiles, **3,000+ Smart Money wallets** picked by on-chain track record, and Solana Whales. 
 
 We also track **380,000+ token deployer wallets (devs)** and **2.7M+ token launches** on Solana, BNB Chain, Base, Ethereum and Robinhood Chain: who created a token, how their other launches ended, rugs, almost bonded tokens and the dev's own trades.
+
+For each token you also get its **snipers** and **insiders**: how many there are and how much of the supply they hold (supply share on 5 chains, insider count on 6). See [Sniper API](https://www.cabalspy.xyz/sniper-api/) and [Insider API](https://www.cabalspy.xyz/insider-api/).
 
 30+ REST endpoints and 8 WebSocket streams deliver every trade, holding and PnL change the moment a tracked wallet moves — no polling.
 
