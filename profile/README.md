@@ -6,9 +6,9 @@ CabalSpy is a **Solana KOL API** and **Smart Money API** for trading terminals, 
 
 We also track **380,000+ token deployer wallets (devs)** and **2.7M+ token launches** on Solana, BNB Chain, Base, Ethereum and Robinhood Chain: who created a token, how their other launches ended, rugs, almost bonded tokens and the dev's own trades.
 
-For each token you also get its **snipers** and **insiders**: how many there are and how much of the supply they hold (supply share on 5 chains, insider count on 6). See [Sniper API](https://www.cabalspy.xyz/sniper-api/) and [Insider API](https://www.cabalspy.xyz/insider-api/).
+**Snipers** are covered as single wallets: who bought within 3 seconds of a token's first trade, at what price, when they sold and what they earned, with a leaderboard, profiles, a live stream and webhooks on Solana, BNB Chain, Base, Ethereum and Robinhood Chain. For each token you also get its **insiders**: how many there are and how much of the supply they hold. See [Sniper API](https://www.cabalspy.xyz/sniper-api/) and [Insider API](https://www.cabalspy.xyz/insider-api/).
 
-30+ REST endpoints and 8 WebSocket streams deliver every trade, holding and PnL change the moment a tracked wallet moves — no polling.
+40+ REST endpoints and 9 WebSocket streams deliver every trade, holding and PnL change the moment a tracked wallet moves — no polling.
 
 ## Solana KOL API in one request
 
@@ -41,13 +41,13 @@ curl "https://api.cabalspy.xyz/v1/tokens/deployer?blockchain=solana&mint=MINT_AD
 
 ## Integrations
 
-**Official SDKs** — REST in all three (Rust without deployer endpoints for now), WebSocket streams in TypeScript and Python
+**Official SDKs** — REST in all three, WebSocket streams in TypeScript and Python
 - TypeScript / JavaScript — [`cabalspy`](https://www.npmjs.com/package/cabalspy) · [cabalspy-js](https://github.com/CabalSpy/cabalspy-js)
 - Python — [`cabalspy`](https://pypi.org/project/cabalspy/) · [cabalspy-python](https://github.com/CabalSpy/cabalspy-python)
 - Rust — [`cabalspy`](https://crates.io/crates/cabalspy) · [cabalspy-rust](https://github.com/CabalSpy/cabalspy-rust)
 
 **AI agents**
-- [CabalSpy MCP Server](https://github.com/CabalSpy/CabalSpy-MCP-Server) — 49 read-only tools for Claude, Cursor and any MCP client: KOL, Smart Money and Whale wallets, token deployers, signals, calls and CabalSpy ID. Listed on Glama.
+- [CabalSpy MCP Server](https://github.com/CabalSpy/CabalSpy-MCP-Server) — 62 read-only tools for Claude, Cursor and any MCP client: KOL, Smart Money and Whale wallets, token deployers, snipers, signals, calls and CabalSpy ID. Listed on Glama.
 - x402 pay-per-request — AI agents pay in USDC, no account or API key: [`cabalspy-x402`](https://github.com/CabalSpy/cabalspy-x402) (TypeScript) · [`cabalspy-x402`](https://github.com/CabalSpy/cabalspy-x402-python) (Python)
 
 **CabalSpy ID — SocialFi layer**
@@ -56,6 +56,7 @@ curl "https://api.cabalspy.xyz/v1/tokens/deployer?blockchain=solana&mint=MINT_AD
 
 **Products**
 - **Deployer API** — the dev behind any token: launches, tier, bond rate, rugs, linked wallets, almost bonded tokens. [Docs](https://docs.cabalspy.xyz/deployer-profile)
+- **Sniper API** — sniper wallets with PnL, win rate and entry speed, the snipers and first buyers of any token, live stream and webhooks. [Docs](https://docs.cabalspy.xyz/sniper-leaderboard)
 - **Deployer webhooks** — launches, migrations, almost bonded tokens and rugs pushed to your server. [Docs](https://docs.cabalspy.xyz/webhooks)
 - **Calls** — curated token calls with measured hit rates via REST and WebSocket. [Docs](https://docs.cabalspy.xyz/calls)
 - **Trading Terminal and Telegram bot** — [app.cabalspy.xyz](https://app.cabalspy.xyz/) · [@CabalSpy_Signal_bot](https://t.me/CabalSpy_Signal_bot)
