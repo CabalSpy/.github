@@ -1,14 +1,25 @@
-# CabalSpy — The Labeled Wallet API: KOLs, Smart Money, Whales, Deployers, Snipers & Insiders
+# CabalSpy: The Labeled Wallet API for KOLs, Smart Money, Whales, Deployers, Snipers & Insiders
 
-**The real-time multi-chain data layer for labeled wallets and token deployers: KOLs, Smart Money, Whales and the devs behind new tokens on Solana, BNB Chain, Base, Ethereum, Robinhood Chain and Elysium.**
+**See who is behind every trade, in real time, on Solana, BNB Chain, Base, Ethereum, Robinhood Chain and Elysium.** For trading terminals, copy trading apps, bots, analysts and AI agents.
 
-CabalSpy is a **Solana KOL API** and **Smart Money API** for trading terminals, copy-trading apps, analysts and AI agents. We track **6,000+ labeled wallets** — **3,000+ KOL wallets** linked to their X (Twitter) profiles, **3,000+ Smart Money wallets** picked by on-chain track record, and Solana Whales. 
+| Data | What you get | Chains |
+|---|---|---|
+| **[KOL API](https://www.cabalspy.xyz/kol-api/)** | 3,400+ KOL wallets with name, picture and X profile: live trades, holdings, PnL, win rate, leaderboards | all 6 |
+| **[Smart Money API](https://www.cabalspy.xyz/smart-money-api/)** | 3,200+ smart money wallets, picked by their on-chain track record, with the same data | all 6 |
+| **Whale wallets** | 25+ whales with trades, holdings and PnL | Solana |
+| **[Token Deployer API](https://www.cabalspy.xyz/deployer-api/)** | The dev behind any token: 546,000+ deployer wallets and 3.3M+ launches with tier, bond rate, rug ratio, linked wallets, dev sells and almost bonded tokens | all except Elysium |
+| **[Sniper API](https://www.cabalspy.xyz/sniper-api/)** | 37,000+ sniper wallets that buy within 3 seconds of a token's first trade: PnL, win rate, entry speed, hold time, and the first buyers of any token | all except Elysium |
+| **[Insider API](https://www.cabalspy.xyz/insider-api/)** | How many insiders hold a token and how much of the supply they own | all 6 (supply share: not Elysium) |
+| **Token data** | Holders, trades, buy pressure, price and market cap of any token that tracked wallets trade | all 6 |
+| **[Signals](https://www.cabalspy.xyz/use-cases/kol-signals/)** | Cluster buys, entries and exits of KOL and smart money wallets | all 6 |
+| **[Bundle detection](https://www.cabalspy.xyz/use-cases/kol-bundle-detection/)** | KOLs that buy together with hidden side wallets | Solana |
+| **[Crypto Calls API](https://www.cabalspy.xyz/calls-api/)** | Curated token calls with measured 24-hour performance | Solana, BNB Chain, Ethereum, Robinhood Chain |
+| **Live data** | 9 WebSocket streams and signed webhooks for launches, bonds, rugs and the trades of a sniper wallet | see [docs](https://docs.cabalspy.xyz/get-started) |
+| **[CabalSpy ID](https://www.cabalspy.xyz/cabalspy-id/)** | The SocialFi layer: login with X, verified wallets, live trades of your users, theses, copy trading, competitions | all 6 |
 
-We also track **380,000+ token deployer wallets (devs)** and **2.7M+ token launches** on Solana, BNB Chain, Base, Ethereum and Robinhood Chain: who created a token, how their other launches ended, rugs, almost bonded tokens and the dev's own trades.
+Tier and bond rate exist on Solana, BNB Chain and Robinhood Chain, almost bonded tokens too. Snipers are tracked since December 29, 2026.
 
-**Snipers** are covered as single wallets: who bought within 3 seconds of a token's first trade, at what price, when they sold and what they earned, with a leaderboard, profiles, a live stream and webhooks on Solana, BNB Chain, Base, Ethereum and Robinhood Chain. For each token you also get its **insiders**: how many there are and how much of the supply they hold. See [Sniper API](https://www.cabalspy.xyz/sniper-api/) and [Insider API](https://www.cabalspy.xyz/insider-api/).
-
-40+ REST endpoints and 9 WebSocket streams deliver every trade, holding and PnL change the moment a tracked wallet moves — no polling.
+40+ REST endpoints, SDKs for TypeScript, Python and Rust, an [MCP server](https://github.com/CabalSpy/CabalSpy-MCP-Server) with 62 tools and [x402](https://www.cabalspy.xyz/x402/) pay per request. Free plan, no credit card.
 
 ## Solana KOL API in one request
 
@@ -28,16 +39,16 @@ curl "https://api.cabalspy.xyz/v1/tokens/deployer?blockchain=solana&mint=MINT_AD
 
 ## Coverage
 
-| Chain | KOL wallets | Smart Money wallets | Whales | Token deployers |
-|---|---|---|---|---|
-| Solana | 1,300+ | 1,000+ | ✓ | 240,000+ |
-| BNB Chain | 2,100+ | 600+ | — | 49,000+ |
-| Base | 2,100+ | 100+ | — | 140,000+ |
-| Ethereum | 2,100+ | 700+ | — | 4,000+ |
-| Robinhood Chain | 2,100+ | 650+ | — | 16,000+ |
-| Elysium | 2,100+ | 50+ | — | — |
+| Chain | KOL wallets | Smart money wallets | Whales | Token deployers | Snipers |
+|---|---|---|---|---|---|
+| Solana | 1,300+ | 1,000+ | 25+ | 285,000+ | 32,000+ |
+| BNB Chain | 2,100+ | 600+ | — | 60,000+ | 3,800+ |
+| Base | 2,100+ | 110+ | — | 177,000+ | 200+ |
+| Ethereum | 2,100+ | 700+ | — | 4,900+ | 350+ |
+| Robinhood Chain | 2,100+ | 650+ | — | 19,000+ | 600+ |
+| Elysium | 2,100+ | 50+ | — | — | — |
 
-*As of December 2026. Every KOL wallet carries a name, X profile and picture. A dev who is active on several chains counts once in the 380,000+.*
+*As of January 2027. A dev or sniper who is active on several chains counts once in the 546,000+ and 37,000+. Live numbers: [cabalspy.xyz](https://www.cabalspy.xyz/).*
 
 ## Integrations
 
@@ -60,7 +71,7 @@ curl "https://api.cabalspy.xyz/v1/tokens/deployer?blockchain=solana&mint=MINT_AD
 - **Deployer webhooks** — launches, migrations, almost bonded tokens and rugs pushed to your server. [Docs](https://docs.cabalspy.xyz/webhooks)
 - **Calls** — curated token calls with measured hit rates via REST and WebSocket. [Docs](https://docs.cabalspy.xyz/calls)
 - **Trading Terminal and Telegram bot** — [app.cabalspy.xyz](https://app.cabalspy.xyz/) · [@CabalSpy_Signal_bot](https://t.me/CabalSpy_Signal_bot)
-- **Leaderboard** — [leaderboard.cabalspy.xyz](https://leaderboard.cabalspy.xyz/) for KOL, Smart Money, Whale and token deployer rankings.
+- **Leaderboard** — [leaderboard.cabalspy.xyz](https://leaderboard.cabalspy.xyz/) for KOL, Smart Money, Whale, token deployer and sniper rankings.
 - **KOL widget** — embeddable live wallet bubble map, one iframe.
 - **Deployer widget** — every token a dev launched, on your site. [Free](https://docs.cabalspy.xyz/deployer-widget)
 - **AlphaBot** — AI call bot surfacing high-signal token calls from real-time KOL activity.
@@ -72,6 +83,8 @@ curl "https://api.cabalspy.xyz/v1/tokens/deployer?blockchain=solana&mint=MINT_AD
 ## Use cases
 
 - **Dev Check** — see who launched a token, their other launches and rugs before you buy. *(all chains except Elysium)*
+- **Sniper Check** — every sniper of a token, the supply they took and what they still hold. *(all chains except Elysium)*
+- **Insider Check** — how many insiders hold a token. *(all chains)*
 - **Launch and Rug Alerts** — a webhook or stream event when a dev launches, a token bonds or rugs. *(all chains except Elysium)*
 - **Almost Bonded** — tokens close to completing their curve. *(Solana, BNB Chain, Robinhood Chain)*
 - **Wallet Tracking** — full trader profile: stats, realized PnL, live holdings and a PnL calendar for any tracked wallet. *(all chains)*
@@ -86,11 +99,11 @@ curl "https://api.cabalspy.xyz/v1/tokens/deployer?blockchain=solana&mint=MINT_AD
 
 ## Who uses it
 
-CabalSpy's KOL API and Smart Money API power [Axiom Exchange](https://x.com/AxiomExchange), [Trade Genius](https://tradegenius.com/), [o1 Exchange](https://x.com/o1_exchange), [Trojan on Solana](https://x.com/TrojanOnSolana) and [Glyde](https://x.com/GlydeGG), among others.
+CabalSpy data runs at [Axiom Exchange](https://x.com/AxiomExchange), [Genius Terminal](https://tradegenius.com/), [o1 Exchange](https://x.com/o1_exchange), [Trojan on Solana](https://x.com/TrojanOnSolana) and [Glyde](https://x.com/GlydeGG), among others.
 
 ## Links
 
-- 🌐 [cabalspy.xyz](https://www.cabalspy.xyz/) — [KOL API](https://www.cabalspy.xyz/kol-api/) · [Smart Money API](https://www.cabalspy.xyz/smart-money-api/) · [Solana KOL API](https://www.cabalspy.xyz/solana-kol-api/) · [Deployer API](https://www.cabalspy.xyz/deployer-api/) · [Calls API](https://www.cabalspy.xyz/calls-api/) · [CabalSpy ID](https://www.cabalspy.xyz/cabalspy-id/) · [SDKs](https://www.cabalspy.xyz/sdks/) · [MCP](https://www.cabalspy.xyz/mcp/) · [Pricing](https://www.cabalspy.xyz/pricing/)
+- 🌐 [cabalspy.xyz](https://www.cabalspy.xyz/) — [KOL API](https://www.cabalspy.xyz/kol-api/) · [Smart Money API](https://www.cabalspy.xyz/smart-money-api/) · [Solana KOL API](https://www.cabalspy.xyz/solana-kol-api/) · [Deployer API](https://www.cabalspy.xyz/deployer-api/) · [Sniper API](https://www.cabalspy.xyz/sniper-api/) · [Insider API](https://www.cabalspy.xyz/insider-api/) · [Calls API](https://www.cabalspy.xyz/calls-api/) · [CabalSpy ID](https://www.cabalspy.xyz/cabalspy-id/) · [SDKs](https://www.cabalspy.xyz/sdks/) · [MCP](https://www.cabalspy.xyz/mcp/) · [Pricing](https://www.cabalspy.xyz/pricing/)
 - 📖 [Documentation](https://docs.cabalspy.xyz/) · [Changelog](https://docs.cabalspy.xyz/changelog)
 - 🔑 [API Dashboard — start for free](https://apidashboard.cabalspy.xyz/register)
 - 🐦 [@CabalSpySol](https://x.com/CabalSpySol)
